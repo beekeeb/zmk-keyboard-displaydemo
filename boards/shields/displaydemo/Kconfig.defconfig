@@ -1,0 +1,41 @@
+if SHIELD_DISPLAYDEMO
+
+CONFIG_ZMK_BOARD_COMPAT=y
+
+config ZMK_KEYBOARD_NAME
+    default "DISPLAY DEMO"
+
+config ZMK_DISPLAY
+    default y
+
+config SPI
+    default y
+
+config LV_Z_VDB_SIZE
+    default 100
+
+config LV_DPI_DEF
+    default 161
+
+config LV_Z_BITS_PER_PIXEL
+    default 1
+
+choice LV_COLOR_DEPTH
+    default LV_COLOR_DEPTH_1
+endchoice
+
+choice ZMK_DISPLAY_WORK_QUEUE
+    default ZMK_DISPLAY_WORK_QUEUE_DEDICATED
+endchoice
+
+choice ZMK_DISPLAY_STATUS_SCREEN
+    default ZMK_DISPLAY_STATUS_SCREEN_CUSTOM
+endchoice
+
+config LV_Z_MEM_POOL_SIZE
+    default 4096
+
+config LV_USE_IMAGE
+    default y
+
+endif
