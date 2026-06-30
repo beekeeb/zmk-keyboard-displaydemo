@@ -52,7 +52,7 @@
         compatible = "sharp,ls0xx";
         spi-max-frequency = <1000000>;
         reg = <0>;
-        width = <144>;
-        height = <168>;
+        width = <160>;
+        height = <68>;
     };
 };

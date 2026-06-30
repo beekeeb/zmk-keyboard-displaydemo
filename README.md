@@ -1,13 +1,13 @@
 # ZMK Display Demo
 
-A minimal ZMK shield demonstrating a custom display status screen on a Seeed XIAO BLE / XIAO nRF52840. It renders an animated cat sprite on a Sharp Memory LCD LS013B7DH05 using LVGL v9. This is mainly for demonstration of the breakout board, so the code quality and performance are not optimized. For other models, See other branches for examples and compiled firmware.
+A minimal ZMK shield demonstrating a custom display status screen on a Seeed XIAO BLE / XIAO nRF52840. It renders an animated cat sprite on a Sharp Memory LCD LS011B7DH03 using LVGL v9. This is mainly for demonstration of the breakout board, so the code quality and performance are not optimized. See other branches for examples and compiled firmware for other models.
 
 ## Hardware
 
-| Component     | Details                                    |
-| ------------- | ------------------------------------------ |
-| MCU board     | Seeed Studio XIAO BLE / XIAO nRF52840      |
-| Display       | Sharp LS013B7DH05 (LS0xx) Memory LCD (144×168, 1-bit) |
+| Component     | Details                                                      |
+| ------------- | ------------------------------------------------------------ |
+| MCU board     | Seeed Studio XIAO BLE / XIAO nRF52840                        |
+| Display       | Sharp LS011B7DH03 (LS0xx) Memory LCD (160×68, 1-bit)         |
 
 ### Pin mapping
 
